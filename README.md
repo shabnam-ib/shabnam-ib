@@ -1,27 +1,51 @@
-# Hi, I’m Shabnam Ibrahimli
+<img src="assets/header.gif" width="100%" alt="Shabnam Ibrahimli · Artificial Intelligence and Computer Science · AI engineering and robotics">
 
-I study Artificial Intelligence and Computer Science at the University of Birmingham. I’m working towards a career in AI engineering, with a particular interest in what we can learn from sensor readings and real-world data.
+<p align="center">
+  <strong>University of Birmingham</strong> &nbsp; · &nbsp; BSc Artificial Intelligence and Computer Science
+</p>
 
-## [Darts player performance analysis](https://github.com/shabnam-ib/Player_performance_analysis)
+I’m Shabnam, a second-year student working towards a career in AI engineering. I like figuring out why a result looks wrong. So far, that’s meant tracking down an unstable sensor reading on a robot and working out how the darts player with the best average aim lost by 84 points.
 
-**Why did the player whose average throw was closest to the bullseye lose by 84 points?** I used Python, pandas and Matplotlib to analyse 150 throws. Player 1’s misses on opposite sides of the board cancelled each other out in the average. Player 2 hit the centre 33 times out of 50 and won.
+## Selected projects
 
-[![Three dartboards showing how tightly each player’s throws clustered around the centre](https://raw.githubusercontent.com/shabnam-ib/Player_performance_analysis/main/throws.png)](https://github.com/shabnam-ib/Player_performance_analysis)
+### [Darts player performance analysis](https://github.com/shabnam-ib/Player_performance_analysis)
 
-## Robotics
+<a href="https://github.com/shabnam-ib/Player_performance_analysis"><img src="assets/darts.png" width="100%" alt="50 throws per player. Player 1 scored 331, Player 2 scored 415 and Player 3 scored 107."></a>
 
-### [Bluetooth-controlled STM32 robot](https://github.com/shabnam-ib/STM32-Bluetooth-Robot) · Mocyborg internship
+Player 1’s average landing point was closest to the bullseye. But throws on opposite sides of the board cancelled each other out in the average. **Player 2 won** by landing 33 of 50 throws in the centre ring.
 
-I tested how a walking robot responded to commands from a phone. I built the firmware in Keil µVision, flashed it with ST-LINK and used LightBlue to check each movement over Bluetooth Low Energy.
+I wrote the scoring logic, menu and charts for a university assignment. The plots above show all 150 throws on the same scale.
 
-[View the robot and movement tests](https://github.com/shabnam-ib/STM32-Bluetooth-Robot#bluetooth-controlled-stm32-robot) · [Download the full recording](https://github.com/shabnam-ib/STM32-Bluetooth-Robot/releases/download/v1.0/Movie.on.07.08.26.at.13.41.mov)
+`Python` · `pandas` · `Matplotlib` &nbsp; [Explore the results](https://github.com/shabnam-ib/Player_performance_analysis#results)
 
-### [Arduino mobile robot](https://github.com/shabnam-ib/Arduino-Mobile-Robot) · University team lead
+### [Bluetooth-controlled walking robot](https://github.com/shabnam-ib/STM32-Bluetooth-Robot)
 
-I led a team of six over ten weeks. We built a two-wheeled robot that could steer around obstacles. I wrote code to display readings from both infrared sensors and programmed the robot’s response when its whiskers touched an obstacle.
+<a href="https://github.com/shabnam-ib/STM32-Bluetooth-Robot"><img src="assets/ble.png" width="100%" alt="A phone running LightBlue sends a command over Bluetooth Low Energy to the STM32 firmware."></a>
 
-[Watch the robot in action](https://github.com/shabnam-ib/Arduino-Mobile-Robot/raw/refs/heads/main/videos/robot-demo.mp4) · [Watch our team presentation](https://github.com/shabnam-ib/Arduino-Mobile-Robot/raw/refs/heads/main/videos/team-presentation.mp4)
+During my robotics internship at **Mocyborg in Shanghai**, I tested how a walking robot responded to commands from a phone. I built the firmware in Keil µVision, flashed it with ST-LINK and used LightBlue to check whether the robot moved in the direction I requested.
 
-## What I’m learning next
+`STM32` · `Keil µVision` · `ST-LINK` · `Bluetooth LE`
 
-I’m learning how to train and evaluate machine learning models in Python. My next goal is to build a model, compare it with a simple baseline and explain where its predictions go wrong.
+[19-second demo](https://github.com/shabnam-ib/STM32-Bluetooth-Robot/blob/main/Mocyborg-Demo.mp4) · [Download the full test with audio (2 min 12 s)](https://github.com/shabnam-ib/STM32-Bluetooth-Robot/releases/download/v1.0/Movie.on.07.08.26.at.13.41.mov)
+
+### [Arduino mobile robot](https://github.com/shabnam-ib/Arduino-Mobile-Robot)
+
+<a href="https://github.com/shabnam-ib/Arduino-Mobile-Robot"><img src="assets/robot.png" width="100%" alt="Three steering examples. The robot drives forward on a clear path, reverses and turns right for a left obstacle, and reverses and pivots right when both sensors detect obstacles."></a>
+
+I led a **six-person team** over ten weeks. I wrote the code that displayed readings from both infrared sensors and programmed the robot’s response to its touch-sensitive whiskers.
+
+When the readings fluctuated, we checked the circuit and found that the resistors had the wrong value. Fitting the specified 2 kΩ resistors stabilised the readings.
+
+`Arduino` · `C++` · `Infrared sensors` · `Servo control`
+
+[Robot demo](https://github.com/shabnam-ib/Arduino-Mobile-Robot/raw/refs/heads/main/videos/robot-demo.mp4) · [Team presentation](https://github.com/shabnam-ib/Arduino-Mobile-Robot/raw/refs/heads/main/videos/team-presentation.mp4)
+
+## What I work with
+
+| Area | Tools | What I use them for |
+| --- | --- | --- |
+| Data analysis | Python, pandas, Matplotlib | Scoring throws and comparing distributions |
+| Embedded systems | Arduino, Keil µVision, ST-LINK | Building firmware and debugging sensor readings |
+| Robot testing | LightBlue, Bluetooth LE | Checking how commands translate into movement |
+
+**Next up** · I’m learning how to evaluate machine learning models in Python. My next goal is to compare a model with a simple baseline and explain where its predictions go wrong.
